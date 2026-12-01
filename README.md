@@ -10,11 +10,15 @@ I build browser-based interfaces and small web apps, including API-powered proje
 
 </div>
 
-## Featured project
+## Featured projects
 
 ### [Movie Search](https://github.com/Tr1cky-Developer/react-moviess)
 
 A React app for searching movies and TV series with the OMDb API. Search titles, filter by type, and browse poster, year, and title details.
+
+### [FoodShop](https://github.com/Tr1cky-Developer/FoodShop)
+
+A React recipe app to search meals, browse categories, and view recipe details with TheMealDB.
 
 ## Toolkit
 
