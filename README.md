@@ -58,6 +58,10 @@ A React app for searching movies and TV series with the OMDb API. Search titles,
 
 A React recipe app to search meals, browse categories, and view recipe details with TheMealDB.
 
+### [Cardio Workout Tracker](https://github.com/Tr1cky-Developer/Kardio-Site)
+
+A browser-based running and cycling log with an interactive Leaflet map, workout summaries, and local browser storage.
+
 ## Contact
 
 [GitHub](https://github.com/Tr1cky-Developer) · [LinkedIn](https://www.linkedin.com/in/ilkin-mammadov-0624a23b1/)
