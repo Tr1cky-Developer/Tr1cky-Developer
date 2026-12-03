@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a2744,100:185FA5&height=140&section=header&text=Ilkin%20Mammadov&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Full-Stack%20Developer%20%C2%B7%20AI%20Systems%20Student&descSize=16&descAlignY=62&descColor=aaaaaa" alt="Ilkin Mammadov" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ilkin-mammadov-0624a23b1/)
-![Location](https://img.shields.io/badge/Vilnius,_Lithuania-0d1117?style=for-the-badge)
+![Location](https://img.shields.io/badge/Vilnius,_Lithuania_·_Baku,_Azerbaijan-0d1117?style=for-the-badge)
 ![University](https://img.shields.io/badge/VILNIUS_TECH_·_AI_Systems-185FA5?style=for-the-badge)
 
 </div>
@@ -112,15 +112,6 @@ Advanced Python Programming course: ranked first in the group and successfully d
 ![Russian](https://img.shields.io/badge/Russian-C2-534AB7?style=flat-square)
 ![English](https://img.shields.io/badge/English-C1-185FA5?style=flat-square)
 ![Turkish](https://img.shields.io/badge/Turkish-B2-BA7517?style=flat-square)
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Tr1cky-Developer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tr1cky-Developer&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
 
 ---
 
