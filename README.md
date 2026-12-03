@@ -1,16 +1,37 @@
 <div align="center">
 
-# Ilkin Mammadov
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a2744,100:185FA5&height=140&section=header&text=Ilkin%20Mammadov&fontSize=38&fontColor=ffffff&fontAlignY=40&desc=Full-Stack%20Developer%20%C2%B7%20AI%20Systems%20Student&descSize=16&descAlignY=62&descColor=aaaaaa" alt="Ilkin Mammadov" />
 
-### Software Engineering Intern · AI Systems Student
-
-I build full-stack web applications and keep growing by shipping practical projects.
-
-[LinkedIn](https://www.linkedin.com/in/ilkin-mammadov-0624a23b1/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ilkin-mammadov-0624a23b1/)
+![Location](https://img.shields.io/badge/Vilnius,_Lithuania-0d1117?style=for-the-badge)
+![University](https://img.shields.io/badge/VILNIUS_TECH_·_AI_Systems-185FA5?style=for-the-badge)
 
 </div>
 
-## Languages and Tools
+---
+
+## 👾 About
+
+I build full-stack web applications and keep growing by shipping practical projects. I work with React and TypeScript on the frontend and Node.js on the backend, and I'm studying Artificial Intelligence Systems at Vilnius TECH to bring machine learning into the products I build.
+
+Right now I'm working on:
+- 🧩 Full-stack features at **Coffeein** (part-time)
+- 🧠 Machine learning fundamentals: CNN vs MLP digit recognition in MATLAB
+- ⚙️ Deepening TypeScript and Next.js
+
+---
+
+## 📊 At a Glance
+
+| 💼 Experience | 🎓 Education | 🏆 Award | 🌐 Languages |
+|:---:|:---:|:---:|:---:|
+| **Full-Stack Developer**<br/>since Jan 2025 | **B.Sc. AI Systems**<br/>Vilnius TECH, 2026 → | **1st place**<br/>Kodland Programming School | **4 languages**<br/>AZ · RU · EN · TR |
+
+---
+
+## 🛠️ Languages and Tools
+
+**Web**
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111" alt="JavaScript" />
@@ -22,46 +43,71 @@ I build full-stack web applications and keep growing by shipping practical proje
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Sass%2FSCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass and SCSS" />
 </p>
+
+**Other languages & tools**
+
 <p>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C Sharp" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop" />
 </p>
 
-## Professional Experience
+---
 
-### Full-Stack Developer · Coffeein
+## 🚀 Featured Projects
 
-Part-time · January 2025 – Present
+| Project | What it does | Stack |
+|---|---|---|
+| 🎬 [**Movie Search**](https://github.com/Tr1cky-Developer/react-moviess) | Search movies and TV series via the OMDb API, filter by type, browse posters, year and title details. | `React` `JavaScript` `REST API` |
+| 🍽️ [**FoodShop**](https://github.com/Tr1cky-Developer/FoodShop) | Recipe app on TheMealDB: search meals, browse categories, open full recipe pages. | `React` `JavaScript` `REST API` |
+| 🏃 [**Cardio Workout Tracker**](https://github.com/Tr1cky-Developer/Kardio-Site) | Running and cycling log with an interactive Leaflet map, workout summaries and local storage. | `JavaScript` `Leaflet` `Web Storage` |
 
-## Education
+---
 
-### VILNIUS TECH — Vilnius Gediminas Technical University
+## 💼 Professional Experience
 
-Bachelor’s degree in Artificial Intelligence Systems · September 2026 – Present
+**Full-Stack Developer · Coffeein** &nbsp;`Part-time · Jan 2025 – Present`
+<!-- TODO: add 2-3 concrete bullets (what you built, with which technologies, what result). -->
 
-## Honors and Awards
+---
 
-### 1st Place · Kodland Programming School
+## 🎓 Education
 
+**VILNIUS TECH — Vilnius Gediminas Technical University**
+Bachelor's degree in Artificial Intelligence Systems · `Sept 2026 – Present`
+
+---
+
+## 🏆 Honors and Awards
+
+**🥇 1st Place · Kodland Programming School**
 Ranked first in my group and defended the final project with distinction.
 
-## Featured Projects
+---
 
-### [Movie Search](https://github.com/Tr1cky-Developer/react-moviess)
+## 🌍 Languages
 
-A React app for searching movies and TV series with the OMDb API. Search titles, filter by type, and browse poster, year, and title details.
+![Azerbaijani](https://img.shields.io/badge/Azerbaijani-Native-0F6E56?style=flat-square)
+![Russian](https://img.shields.io/badge/Russian-C2-534AB7?style=flat-square)
+![English](https://img.shields.io/badge/English-C1-185FA5?style=flat-square)
+![Turkish](https://img.shields.io/badge/Turkish-B2-BA7517?style=flat-square)
 
-### [FoodShop](https://github.com/Tr1cky-Developer/FoodShop)
+---
 
-A React recipe app to search meals, browse categories, and view recipe details with TheMealDB.
+## 📈 GitHub Stats
 
-### [Cardio Workout Tracker](https://github.com/Tr1cky-Developer/Kardio-Site)
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Tr1cky-Developer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tr1cky-Developer&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
 
-A browser-based running and cycling log with an interactive Leaflet map, workout summaries, and local browser storage.
+---
 
-## Contact
+## 📫 Contact
 
 [GitHub](https://github.com/Tr1cky-Developer) · [LinkedIn](https://www.linkedin.com/in/ilkin-mammadov-0624a23b1/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:185FA5,60:1a2744,100:0d1117&height=100&section=footer" alt="" width="100%" />
