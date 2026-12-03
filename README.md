@@ -14,6 +14,8 @@
 
 I build full-stack web applications and keep growing by shipping practical projects. I work with React and TypeScript on the frontend and Node.js on the backend, and I'm studying Artificial Intelligence Systems at Vilnius TECH to bring machine learning into the products I build.
 
+My work so far covers authentication systems, database-driven applications, blog platforms and REST API integrations.
+
 Right now I'm working on:
 - 🧩 Full-stack features at **Coffeein** (part-time)
 - 🧠 Machine learning fundamentals: CNN vs MLP digit recognition in MATLAB
@@ -23,9 +25,9 @@ Right now I'm working on:
 
 ## 📊 At a Glance
 
-| 💼 Experience | 🎓 Education | 🏆 Award | 🌐 Languages |
-|:---:|:---:|:---:|:---:|
-| **Full-Stack Developer**<br/>since Jan 2025 | **B.Sc. AI Systems**<br/>Vilnius TECH, 2026 → | **1st place**<br/>Kodland Programming School | **4 languages**<br/>AZ · RU · EN · TR |
+| 💼 Experience | 🎓 Education | 🏆 Award | 🌐 Languages | 📝 Tests |
+|:---:|:---:|:---:|:---:|:---:|
+| **Full-Stack Developer**<br/>since Jan 2025 | **B.Sc. AI Systems**<br/>Vilnius TECH, 2026 → | **1st place**<br/>Kodland Programming School | **4 languages**<br/>AZ · RU · EN · TR | **IELTS 7.0**<br/>**SAT 1360** |
 
 ---
 
@@ -79,12 +81,28 @@ Right now I'm working on:
 **VILNIUS TECH — Vilnius Gediminas Technical University**
 Bachelor's degree in Artificial Intelligence Systems · `Sept 2026 – Present`
 
+**Elitar Gymnasium** — Computer Science
+`2015 – June 2026` · GPA 90/100
+
 ---
 
 ## 🏆 Honors and Awards
 
 **🥇 1st Place · Kodland Programming School**
-Ranked first in my group and defended the final project with distinction.
+Advanced Python Programming course: ranked first in the group and successfully defended the final project with distinction.
+
+---
+
+## 📜 Certifications
+
+| Certificate | Issuer | Date |
+|---|---|---|
+| Node.js – Complete Course | Udemy | Mar 2025 |
+| Web Developer | Udemy | May 2024 |
+| Advanced Python Programming | Kodland | Sep 2021 |
+| CFE Financial Education Program | CFE | Dec 2024 |
+
+**Test scores:** IELTS Academic **7.0** (Dec 2025) · SAT **1360** (Dec 2025: Math 790, Verbal 570)
 
 ---
 
